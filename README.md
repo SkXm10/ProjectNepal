@@ -1,4 +1,4 @@
-## Team
+## Team Project
 Group project by Group M at [Tokyo Technical College].
 
 - SkXm: built the website structure and all pages (HTML),
